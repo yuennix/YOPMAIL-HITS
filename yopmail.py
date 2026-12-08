@@ -241,7 +241,7 @@ def draw_ui():
             sys.stdout.write("\033[H\033[J")
 
             print(C_CYAN + "  ╔══════════════════════════════════════════════╗" + C_RESET)
-            print(C_CYAN + "  ║" + C_WHITE + C_BOLD + "      ⚡ N O V A L  x  Y O P M A I L ⚡       " + C_CYAN + "║" + C_RESET)
+            print(C_CYAN + "  ║" + C_WHITE + C_BOLD + "      ⚡ W E Y N  x  Y O P M A I L ⚡       " + C_CYAN + "║" + C_RESET)
             print(C_CYAN + "  ║" + C_GRAY + "           v7.0  ·  PREMIUM EDITION          " + C_CYAN + "║" + C_RESET)
             print(C_CYAN + "  ╠══════════════════════════════════════════════╣" + C_RESET)
 
@@ -321,7 +321,7 @@ def worker():
 
                 term_msg = (
                     "\n" + C_GREEN + "  ╔════════════════════════════════════════════╗\n" +
-                    "  ║  🔥 NOVAL ENGINE - INSTA HIT FOUND         ║\n" +
+                    "  ║  🔥 WEYN ENGINE - INSTA HIT FOUND         ║\n" +
                     "  ╠════════════════════════════════════════════╣\n" +
                     "  ║  📧 MAIL     : " + C_YELLOW + email.ljust(28) + C_GREEN + " ║\n" +
                     "  ║  👤 USER     : " + C_WHITE + prefix.ljust(28) + C_GREEN + " ║\n" +
@@ -339,7 +339,7 @@ def worker():
                     f.write(email + " | " + mask + " | " + time_str + "\n")
 
                 tg_msg = (
-                    "<b>💎 NOVAL YOPMAIL ENGINE</b>  ─  <b>HIT FOUND</b>\n\n"
+                    "<b>💎 WEYN YOPMAIL ENGINE</b>  ─  <b>HIT FOUND</b>\n\n"
                     "┌─────────────────────────\n"
                     "│ 📧 <b>Mail</b>      :  <code>" + email + "</code>\n"
                     "│ 👤 <b>User</b>      :  <i>" + prefix + "</i>\n"
